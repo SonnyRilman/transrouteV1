@@ -1,0 +1,5807 @@
+{
+  "AA YKPN": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Abu Bakar Ali": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "AM Sangaji - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "AM Sangaji - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Ambarukmo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Ambarukmo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Among Rogo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Among Rogo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "APMD - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "APMD - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Atakrib Jl. Magelang": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "9",
+      "L-1"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Babarsari - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "5A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Babarsari - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Badran": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "9",
+      "2B",
+      "11",
+      "8",
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Bandara Adisujtipto": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Banguntapan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Banguntapan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Basen": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Batas Kota Jl. Monjali - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Batas Kota Jll. Monjali - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Bayeman - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Bayeman - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Bhayangkara": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "3B",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Binamarga": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Biologi UGM": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A",
+      "4B",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "BKD - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "BKD - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "BKPM": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Blok O": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Borobudur Plaza": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Boulevard UII": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "BPD Gamping": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "BPD Kalasan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "BRI Bantul": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Budi Mulia Dua - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Budi Mulia Dua - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Bulog": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "2B",
+      "11",
+      "4B",
+      "3A",
+      "13",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Cik Di Tiro": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "3A",
+      "11",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Cupuwatu": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Daytrans Jl. Magelang": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "5B",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "De Britto": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "1A",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Demak Ijo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Demak Ijo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Demangan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "1A",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dentes Godean": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Diklat PU": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Diponegoro": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dishub DIY - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "5A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dishub DIY - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Disnakertrans - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Disnakertrans - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dongkelan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dongkelan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dr. Yap": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "11",
+      "3B",
+      "5B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Druwo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Druwo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dukuh - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dukuh - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dusun Kledokan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dusun Kledokan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Dusun Ngawen": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Edotel Kalasan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Edotel Kalasan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Eks Bioskop Mataram": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Eks Hotel Nataputra": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Eks Menara Kopi - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "1A",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Eks Menara Kopi - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A",
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Eks Stasiun Bantul": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Fisipol UGM - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Fisipol UGM - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "FKG UGM - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A",
+      "4B",
+      "5B",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "FKG UGM - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "3B",
+      "12",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Flyover Lempuyangan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Galeria Mall": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gambiran - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gambiran - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gardu PLN - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gardu PLN - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gedung Wanita": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A",
+      "4B",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gembira Loka - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gembira Loka - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gereja Pugeran - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gereja Pugeran - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "GKJ Wirobrajan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gudang SGM - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "3A",
+      "4B",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Gudang SGM - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "3A",
+      "4B",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hayam Wuruk - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hayam Wuruk - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hokben Jakal - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "3A",
+      "4B",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hokben Jakal - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "5B",
+      "12",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hotel Abadi": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hotel Andika Putera": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hotel Noola": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hotel Pramesthi": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hotel Utara - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hotel Utara - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "9",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hotel Vidi": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "5B",
+      "12",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Hyundai": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "3B",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Indogrosir": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "9",
+      "L-1"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Indomaret Klajuran - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Indomaret Klajuran - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Indomaret Pokoh Sambiroto - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Indomaret Pokoh Sambiroto - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Instiper - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Instiper - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Janti Selatan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "1A",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Janti Utara": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "3A",
+      "5A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jayakarta": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "3B",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "JEC": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jend. Sudirman - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jend. Sudirman - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "3B",
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jl. Mataram": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "15",
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jl. Raya Kabunan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jl. Raya Kabunan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jl. Suroto": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jlagran": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "3B",
+      "8",
+      "L-1"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jogja City Mall - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "9",
+      "L-1"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jogja City Mall - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "5B",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jogjatronik": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jogokariyan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jogokariyan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jokteng Kulon": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "3A",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Jokteng Wetan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kal. Pendowoharjo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kal. Pendowoharjo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kal. Sidoarum - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kal. Sidoarum - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kal. Sukoharjo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kal. Sukoharjo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kal. Wedomartani - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kal. Wedomartani - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kap. Bantul": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kap. Godean - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kap. Godean - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kap. Ngaglik": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kesbangpol - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Kesbangpol - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Pos Demak Ijo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kantor Pos Demak Ijo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kanwil DJPb": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "3A",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Karangjati - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Karangjati - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Karangwaru - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "L-1"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Karangwaru - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "5B",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Katamso": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kehutanan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kehutanan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kentungan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "4A",
+      "5B",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "KHA Dahlan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B",
+      "15",
+      "8",
+      "10",
+      "6",
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "KHA Dahlan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "15",
+      "8",
+      "3B",
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "KKP Yogyakarta": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kledokan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kompi Senapan-C": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kopma UGM": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A",
+      "4B",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Koramil Godean - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Koramil Godean - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kosudgama": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kotabaru": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "KPPN": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "KR - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "KR - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kricak": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "5B",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Kridosono": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "4A",
+      "2B",
+      "11",
+      "1A",
+      "4B",
+      "8",
+      "10",
+      "3A",
+      "13",
+      "5B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "KS Tubun": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "KUA Depok - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "KUA Depok - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lap. Karang - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lap. Karang - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lap. Kasihan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lap. Kasihan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lap. Klidon - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lap. Klidon - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lapas Wirogunan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lapas Wirogunan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lempuyangan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "4B",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Letjen Suprapto": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lowanu - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Lowanu - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "LPP": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Madukismo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Madukismo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Maguwo Sambilegi": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "14",
+      "3B",
+      "3A",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Makam Gajah - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Makam Gajah - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Makam Prajurit": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Makam Sorogenen": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Malioboro 1": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "1A",
+      "15",
+      "8",
+      "6",
+      "3A",
+      "10",
+      "13",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Malioboro 2": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "1A",
+      "15",
+      "8",
+      "6",
+      "3A",
+      "10",
+      "13",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Malioboro 3": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "1A",
+      "15",
+      "8",
+      "6",
+      "3A",
+      "10",
+      "13",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "MAN 1": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "MAN 2 Sleman - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "MAN 2 Sleman - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Mandala Krida - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Mandala Krida - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Manggung": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "3A",
+      "4B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Mangkubumi 1": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "1A",
+      "8",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Mangkubumi 2": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "1A",
+      "8",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "McD": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "McD Jakal": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "3A",
+      "4B",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Metro Nogotirto - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Metro Nogotirto - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Mirota Babarsari": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "3A",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Mirota Godean - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Mirota Godean - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "MM UGM": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "12",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "MMTC Yogyakarta": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "5B",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Monjali - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B",
+      "2A",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Monjali - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "2A",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Mualimin - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Mualimin - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Museum Bahari": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Museum Biologi": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Museum Perjuangan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Neutron Godean - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Neutron Godean - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Ngabean": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "9",
+      "2B",
+      "11",
+      "15",
+      "8",
+      "3B",
+      "3A",
+      "6",
+      "10",
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Nitikan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Nogosaren": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Nyutran Tamansiswa": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Olive Glagahsari": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pakualaman": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pakuwon Mall - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pakuwon Mall - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pandeyan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Park and Ride Gamping": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Angkasa": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Bantul - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Bantul - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Demangan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Gamping - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Gamping - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Giwangan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "3A",
+      "4B",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Giwangan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "3A",
+      "4B",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Jangkang - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Jangkang - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Kalasan -  B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Kalasan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Kolombo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Kolombo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Kranggan Selatan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "11",
+      "8",
+      "3B",
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Kranggan Timur": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Legi - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Legi - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Niten - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Niten - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Pathuk": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "3B",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Pingit - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Pingit - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Sentul": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Sepeda": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Serangan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "13",
+      "9",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Serangan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Telo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Telo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Tlogorejo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasar Tlogorejo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasty - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pasty - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "PDAM Monjali - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "PDAM Monjali - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "PDIN": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pegadaian": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pelem Gurih - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pelem Gurih - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Perintis Kemerdekaan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Perintis Kemerdekaan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Perumahan Nogotirto": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pilar": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "PKU Gamping": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Plaza UNY": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B",
+      "12",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Plengkung Gading - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Plengkung Gading - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Polres Bantul": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Polsek Depok Timur - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Polsek Depok Timur - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Polsek Godean - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Polsek Godean - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Poltekkes BSI": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pramuka": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Prayan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B",
+      "12",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Prayan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "12",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Progo": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "15",
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pujokusuman": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Purawisata - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Purawisata - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Pusat Kuliner Belut Godean": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Puskesmas Ngaglik - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Puskesmas Ngaglik - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Puskesmas Ngemplak - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Puskesmas Ngemplak - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Raminten - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Raminten - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RRI Gejayan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Bethesda": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A",
+      "5B",
+      "2A",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Bhayangkara - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Bhayangkara - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Hardjolukito": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Hidayatullah": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS JIH": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Kemasan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Kemasan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Panti Nugroho": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Panti Rapih": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Sardjito - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A",
+      "4B",
+      "5B",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RS Sardjito - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "3B",
+      "12",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RSU Gramedika - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "RSU Gramedika - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Ruba Graha - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Ruba Graha - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Sahid J-Walk": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "5A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Samirono": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Samsat": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Sanata Dharma": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Santren": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B",
+      "12",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Saudagaran": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SD Unggulan Aisyiyah - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SD Unggulan Aisyiyah - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SDN 1 Demak Ijo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SDN 1 Demak Ijo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SDN 1 Depok -  A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SDN 1 Depok - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SDN Gedong Tengen": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SDN Kintelan 1": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SDN Percobaan 3 Pakem": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SDN Selomulyo - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SDN Selomulyo - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Selokan Mataram Maguwo": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Senopati": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SGM Kusumanegara - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "4B",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SGM Kusumanegara - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "4A",
+      "10",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Babadan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Babadan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Bantulan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Bantulan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Besi Jakal - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Besi Jakal - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Degolan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Degolan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Diklat DIY - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Diklat DIY - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Gesikan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Gesikan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Gose - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Gose - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Kabunan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Kabunan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Kasongan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Kasongan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Kenti - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Kenti - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Losari - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Losari - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Mandungan (Iwak Kalen) - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Mandungan (Iwak Kalen) - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Munggur - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Munggur - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Palem Raya - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Palem Raya - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Selomartani - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Selomartani - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Simpang Wojo": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMA Muh 3": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMA N 5": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMAN 1 - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "13",
+      "9",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMAN 1 - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMAN 1 Bantul - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMAN 1 Bantul - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMAN 1 Kasihan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMAN 1 Kasihan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMAN 2 Ngaglik - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMAN 2 Ngaglik - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMAN 7": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "3B",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMK Muh 3": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMK Seni - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMK Seni - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMKN 1 Depok - Jl. Raya Tajem - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMKN 1 Depok - Jl. Raya Tajem - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMKN 1 Depok - Ring Road Utara": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMKN 3": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMKN 5 - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMKN 5 - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMP Kanisius Gayam - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMP Kanisius Gayam - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMP Muh 3": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 1 - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "11",
+      "3B",
+      "5B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 1 - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "3A",
+      "11",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 11": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "13",
+      "9",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 14": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "9",
+      "2B",
+      "11",
+      "8",
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 2 Bantul - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 2 Bantul - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 2 Ngaglik - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 2 Ngaglik - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 4 Pakem": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 6": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 9 - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SMPN 9 - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Sosrowijayan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "L-1",
+      "3B",
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SPBU Concat - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B",
+      "12",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SPBU Concat - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "12",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SPBU Kaliurang - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SPBU Kaliurang - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SPBU Mindi - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SPBU Mindi - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SPBU Monjali - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "SPBU Monjali - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Stasiun Lempuyangan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "4A",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Stasiun Yogyakarta": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "3B",
+      "8",
+      "L-1"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "STIE Kerjasama": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "STIE YKPN - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "STIE YKPN - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Stikes Guna Bangsa": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "STSRD Visi Tamansiswa": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Superindo Jakal - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Superindo Jakal - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Superindo Urip Sumoharjo": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A",
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Suryodiningratan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Suryodiningratan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Suryotomo": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "15",
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Susteran Novisiat": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "12",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Taman Makam Pahlawan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Taman Makam Pahlawan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Taman Pintar": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "15",
+      "10",
+      "6",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tamansari": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "15",
+      "3A",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tamantirto - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tamantirto - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tarumartani - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tarumartani - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tegal Gendu - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tegal Gendu - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tegal Turi - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tegal Turi - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tejokusuman": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "9",
+      "11",
+      "15",
+      "6",
+      "3B",
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Teknik UGM - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Teknik UGM - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Teras 2": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "15",
+      "10",
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Terminal Condongcatur": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "4A",
+      "2B",
+      "4B",
+      "12",
+      "3B",
+      "3A",
+      "5B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Terminal Giwangan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "9",
+      "11",
+      "4B",
+      "3B",
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Terminal Jombor": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "L-1",
+      "9",
+      "8",
+      "5B",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Terminal Pakem": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Terminal Palbapang": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Terminal Prambanan": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Timoho - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Timoho - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10",
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Timur Jembatan Yapah - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Timur Jembatan Yapah - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "TK BIAS": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "TNI AL - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "TNI AL - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "10"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Toko Saerah - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Toko Saerah - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "13"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Transmart": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "1A",
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tugu Adipura": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "15"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tugu Batas Desa Yapah - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Tugu Batas Desa Yapah - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "TVRI - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "9",
+      "L-1"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "TVRI- B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UAD Jl. Pramuka": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UAD Ring Road Selatan - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UAD Ring Road Selatan - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11",
+      "9"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UII (Barat Jalan)": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UII (Timur Jalan)": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UIN Sunan Kalijaga - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UIN Sunan Kalijaga - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UKDW": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UMY - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UMY - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Universitas Aisyiyah": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Universitas Alma Ata": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Universitas BSI - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Universitas BSI - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "6"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UNRIYO - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UNRIYO - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UNU": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UNY Colombo": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12",
+      "2A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UPN Veteran": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "5A",
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UTY Glagahsari - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UTY Glagahsari - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UTY Ring Road Utara - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "UTY Ring Road Utara - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "8"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Veteran": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Vokasi UGM": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B",
+      "12",
+      "4A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Wedangan Kampoeng - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Wedangan Kampoeng - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Westlake - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Westlake - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Widya Wiwaha - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Widya Wiwaha - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Wirosaban": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "3A"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Wojo (Randubelang) - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Wojo (Randubelang) - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "11"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "Wonocatur": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "1B",
+      "3B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "XT Square": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "4A",
+      "2B"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "YAKKUM - A": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  },
+  "YAKKUM - B": {
+    "alamat": "Yogyakarta",
+    "fasilitas": [
+      "Shelter Standar"
+    ],
+    "koridor": [
+      "14",
+      "12"
+    ],
+    "jam_operasi": "05:00 - 21:00",
+    "status": "Aktif"
+  }
+}
